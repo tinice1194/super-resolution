@@ -1,0 +1,83 @@
+(sr_env) PS G:\super_resolution_project> python train_red.py                                                             
+[Stage 1 - Red 4x SR NN] Training on cuda (LR=80x80 -> HR=320x320, AMP=True)
+Caching Train DIV2K in RAM: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 800/800 [01:01<00:00, 12.92it/s]
+Caching Val DIV2K in RAM: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 100/100 [00:08<00:00, 12.44it/s]
+Epoch 01 | Loss: 0.0500 | Val 4x PSNR: 22.52 dB | Val SSIM: 0.6025                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (22.52 dB)
+Epoch 02 | Loss: 0.0494 | Val 4x PSNR: 22.63 dB | Val SSIM: 0.6081                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (22.63 dB)
+Epoch 03 | Loss: 0.0469 | Val 4x PSNR: 22.98 dB | Val SSIM: 0.6321                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (22.98 dB)
+Epoch 04 | Loss: 0.0451 | Val 4x PSNR: 23.09 dB | Val SSIM: 0.6391                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.09 dB)
+Epoch 05 | Loss: 0.0444 | Val 4x PSNR: 23.20 dB | Val SSIM: 0.6471                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.20 dB)
+Epoch 06 | Loss: 0.0440 | Val 4x PSNR: 23.24 dB | Val SSIM: 0.6497                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.24 dB)
+Epoch 07 | Loss: 0.0438 | Val 4x PSNR: 23.26 dB | Val SSIM: 0.6514                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.26 dB)
+Epoch 08 | Loss: 0.0436 | Val 4x PSNR: 23.29 dB | Val SSIM: 0.6518                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.29 dB)
+Epoch 09 | Loss: 0.0432 | Val 4x PSNR: 23.31 dB | Val SSIM: 0.6527                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.31 dB)
+Epoch 10 | Loss: 0.0431 | Val 4x PSNR: 23.31 dB | Val SSIM: 0.6511                                                                                                                                                                                     
+Epoch 11 | Loss: 0.0428 | Val 4x PSNR: 23.29 dB | Val SSIM: 0.6498                                                                                                                                                                                     
+Epoch 12 | Loss: 0.0428 | Val 4x PSNR: 23.31 dB | Val SSIM: 0.6515                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.31 dB)
+Epoch 13 | Loss: 0.0432 | Val 4x PSNR: 23.35 dB | Val SSIM: 0.6558                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.35 dB)
+Epoch 14 | Loss: 0.0430 | Val 4x PSNR: 23.37 dB | Val SSIM: 0.6565                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.37 dB)
+Epoch 15 | Loss: 0.0424 | Val 4x PSNR: 23.38 dB | Val SSIM: 0.6579                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.38 dB)
+Epoch 16 | Loss: 0.0428 | Val 4x PSNR: 23.38 dB | Val SSIM: 0.6566                                                                                                                                                                                     
+Epoch 17 | Loss: 0.0424 | Val 4x PSNR: 23.38 dB | Val SSIM: 0.6565                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.38 dB)
+Epoch 18 | Loss: 0.0426 | Val 4x PSNR: 23.40 dB | Val SSIM: 0.6595                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.40 dB)
+Epoch 19 | Loss: 0.0424 | Val 4x PSNR: 23.41 dB | Val SSIM: 0.6606                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.41 dB)
+Epoch 20 | Loss: 0.0423 | Val 4x PSNR: 23.41 dB | Val SSIM: 0.6592                                                                                                                                                                                     
+Epoch 21 | Loss: 0.0421 | Val 4x PSNR: 23.39 dB | Val SSIM: 0.6560                                                                                                                                                                                     
+Epoch 22 | Loss: 0.0423 | Val 4x PSNR: 23.42 dB | Val SSIM: 0.6594                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.42 dB)
+Epoch 23 | Loss: 0.0423 | Val 4x PSNR: 23.41 dB | Val SSIM: 0.6586                                                                                                                                                                                     
+Epoch 24 | Loss: 0.0424 | Val 4x PSNR: 23.42 dB | Val SSIM: 0.6593                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.42 dB)
+Epoch 25 | Loss: 0.0423 | Val 4x PSNR: 23.42 dB | Val SSIM: 0.6595                                                                                                                                                                                     
+  -> Saved new best Red 4x SR checkpoint (23.42 dB)
+(sr_env) PS G:\super_resolution_project> python train_yellow.py                                                          
+[Stage 2 - Yellow HR Stitcher] Training on cuda (Stage2=12 ep + Joint=3 ep)
+Caching Train_Grid DIV2K in RAM: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 800/800 [00:54<00:00, 14.75it/s]
+Caching Val_Grid DIV2K in RAM: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 100/100 [00:07<00:00, 13.91it/s]
+Epoch 01 [Yellow NN] | Loss: 0.0432 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+  -> Saved new best Yellow NN checkpoint (23.60 dB)
+Epoch 02 [Yellow NN] | Loss: 0.0436 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 03 [Yellow NN] | Loss: 0.0437 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 04 [Yellow NN] | Loss: 0.0439 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+  -> Saved new best Yellow NN checkpoint (23.60 dB)
+Epoch 05 [Yellow NN] | Loss: 0.0436 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 06 [Yellow NN] | Loss: 0.0440 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 07 [Yellow NN] | Loss: 0.0435 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 08 [Yellow NN] | Loss: 0.0439 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 09 [Yellow NN] | Loss: 0.0433 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 10 [Yellow NN] | Loss: 0.0434 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 11 [Yellow NN] | Loss: 0.0436 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+Epoch 12 [Yellow NN] | Loss: 0.0433 | Val 4x PSNR: 23.60 dB | Val SSIM: 0.6640                                                                                                                                                                         
+
+[Joint Fine-Tuning] Unfreezing Stage 1 (lr=1e-05) + Stage 2...
+Epoch 13 [Joint] | Loss: 0.0433 | Val 4x PSNR: 23.61 dB | Val SSIM: 0.6655                                                                                                                                                                             
+  -> Saved new best Yellow NN checkpoint (23.61 dB)
+Epoch 14 [Joint] | Loss: 0.0433 | Val 4x PSNR: 23.61 dB | Val SSIM: 0.6644                                                                                                                                                                             
+Epoch 15 [Joint] | Loss: 0.0438 | Val 4x PSNR: 23.61 dB | Val SSIM: 0.6643                                                                                                                                                                             
+(sr_env) PS G:\super_resolution_project> python inference_stitch.py                                                      
+[Full 4x Super-Resolution Evaluation] Running on cuda (LR Halo=8px, TTA=True)
+Loaded Stage 1 weights from checkpoints\red_sr4x_joint.pth
+Loaded Stage 2 weights from checkpoints\yellow_stitcher_sr4x_best.pth
+Evaluating Full 4x SR Images: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 100/100 [00:51<00:00,  1.95it/s]
+
+--- Original HR vs. 4x Super-Resolution Evaluation (100 full-res images) ---
+1. 4x Bicubic Upscale     | Accuracy: PSNR = 24.69 dB, SSIM = 0.6186 | Error: MAE = 0.0412, RMSE = 0.0618 (15.76/255 px)
+2. After Stage 1 (Red 4x) | Accuracy: PSNR = 26.27 dB, SSIM = 0.7256 | Error: MAE = 0.0322, RMSE = 0.0531 (13.54/255 px)
+3. After Stage 2 (Yellow) | Accuracy: PSNR = 26.27 dB, SSIM = 0.7256 | Error: MAE = 0.0322, RMSE = 0.0531 (13.54/255 px)
+Saved 6 pipeline stage reference images to 'reference_outputs/'.
